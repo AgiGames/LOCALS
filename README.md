@@ -22,15 +22,15 @@ Contains dataset, models and implementation source code of LOCALS.
 
 - **Training Loss Curve**
   
-  ![Training Loss Curve](https://github.com/AgiGames/LOCALS/blob/main/figures/smoothed_training_loss.png)
+  ![Training Loss Curve](https://raw.githubusercontent.com/AgiGames/LOCALS/main/figures/smoothed_training_loss.png)
 
 - **Test Results**
   
-  ![Test Results](https://github.com/AgiGames/LOCALS/blob/main/figures/visualised_predictions.png)
+  ![Test Results](https://raw.githubusercontent.com/AgiGames/LOCALS/main/figures/visualised_predictions.png)
 
 - **Recall, Precision, F1-Score**
 
-  ![Recall, Precision, F1-Score](https://github.com/AgiGames/LOCALS/blob/main/figures/recall-precision-f1score.png)
+  ![Recall, Precision, F1-Score](https://raw.githubusercontent.com/AgiGames/LOCALS/main/figures/recall-precision-f1score.png)
 
 ## Evaluated Metrics on Random Seeds
 
